@@ -1,0 +1,112 @@
+[
+  {
+    "id": "patt-0001",
+    "first_name": "Aarav",
+    "last_name": "Shah",
+    "dob": "1985-04-12",
+    "gender": "male",
+    "email": "aarav.shah@example.com",
+    "phone": "+1-555-0101",
+    "notes": "No known allergies. Previous surgery 2018.",
+    "created_at": "2025-10-28T08:00:00.000Z"
+  },
+  {
+    "id": "patt-0002",
+    "first_name": "Meera",
+    "last_name": "Patel",
+    "dob": "1992-11-03",
+    "gender": "female",
+    "email": "meera.patel@example.com",
+    "phone": "+1-555-0102",
+    "notes": "Diabetic (type 2). On metformin.",
+    "created_at": "2025-10-28T08:05:00.000Z"
+  },
+  {
+    "id": "patt-0003",
+    "first_name": "Rohan",
+    "last_name": "Kumar",
+    "dob": "1978-06-20",
+    "gender": "male",
+    "email": "rohan.kumar@example.com",
+    "phone": "+1-555-0103",
+    "notes": "Hypertension. On lisinopril.",
+    "created_at": "2025-10-28T08:10:00.000Z"
+  },
+  {
+    "id": "patt-0004",
+    "first_name": "Sana",
+    "last_name": "Ali",
+    "dob": "2001-02-17",
+    "gender": "female",
+    "email": "sana.ali@example.com",
+    "phone": "+1-555-0104",
+    "notes": "Asthma; uses inhaler as needed.",
+    "created_at": "2025-10-28T08:15:00.000Z"
+  },
+  {
+    "id": "patt-0005",
+    "first_name": "Vikram",
+    "last_name": "Desai",
+    "dob": "1969-09-09",
+    "gender": "male",
+    "email": "vikram.desai@example.com",
+    "phone": "+1-555-0105",
+    "notes": "History of myocardial infarction (2019).",
+    "created_at": "2025-10-28T08:20:00.000Z"
+  },
+  {
+    "id": "patt-0006",
+    "first_name": "Anika",
+    "last_name": "Sen",
+    "dob": "1998-07-30",
+    "gender": "female",
+    "email": "anika.sen@example.com",
+    "phone": "+1-555-0106",
+    "notes": "Pregnant, second trimester.",
+    "created_at": "2025-10-28T08:25:00.000Z"
+  },
+  {
+    "id": "patt-0007",
+    "first_name": "Karan",
+    "last_name": "Gupta",
+    "dob": "1989-12-01",
+    "gender": "male",
+    "email": "karan.gupta@example.com",
+    "phone": "+1-555-0107",
+    "notes": "Smoker. Counseled for cessation.",
+    "created_at": "2025-10-28T08:30:00.000Z"
+  },
+  {
+    "id": "patt-0008",
+    "first_name": "Fatima",
+    "last_name": "Khan",
+    "dob": "1975-05-14",
+    "gender": "female",
+    "email": "fatima.khan@example.com",
+    "phone": "+1-555-0108",
+    "notes": "Allergic to penicillin.",
+    "created_at": "2025-10-28T08:35:00.000Z"
+  },
+  {
+    "id": "patt-0009",
+    "first_name": "Dev",
+    "last_name": "Reddy",
+    "dob": "2003-03-22",
+    "gender": "male",
+    "email": "dev.reddy@example.com",
+    "phone": "+1-555-0109",
+    "notes": "No chronic conditions.",
+    "created_at": "2025-10-28T08:40:00.000Z"
+  },
+  {
+    "id": "patt-0010",
+    "first_name": "Isha",
+    "last_name": "Malhotra",
+    "dob": "1995-08-05",
+    "gender": "female",
+    "email": "isha.malhotra@example.com",
+    "phone": "+1-555-0110",
+    "notes": "Active athlete, runner.",
+    "created_at": "2025-10-28T08:45:00.000Z"
+  }
+]

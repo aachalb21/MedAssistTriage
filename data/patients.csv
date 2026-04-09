@@ -1,0 +1,21 @@
+id,first_name,last_name,dob,gender,email,phone,notes,created_at
+patt-0001,Aarav,Shah,1985-04-12,male,aarav.shah@example.com,+1-555-0101,"No known allergies. Previous surgery 2018.",2025-10-28T08:00:00Z
+patt-0002,Meera,Patel,1992-11-03,female,meera.patel@example.com,+1-555-0102,"Diabetic (type 2). On metformin.",2025-10-28T08:05:00Z
+patt-0003,Rohan,Kumar,1978-06-20,male,rohan.kumar@example.com,+1-555-0103,"Hypertension. On lisinopril.",2025-10-28T08:10:00Z
+patt-0004,Sana,Ali,2001-02-17,female,sana.ali@example.com,+1-555-0104,"Asthma; uses inhaler as needed.",2025-10-28T08:15:00Z
+patt-0005,Vikram,Desai,1969-09-09,male,vikram.desai@example.com,+1-555-0105,"History of myocardial infarction (2019).",2025-10-28T08:20:00Z
+patt-0006,Anika,Sen,1998-07-30,female,anika.sen@example.com,+1-555-0106,"Pregnant, second trimester.",2025-10-28T08:25:00Z
+patt-0007,Karan,Gupta,1989-12-01,male,karan.gupta@example.com,+1-555-0107,"Smoker. Counseled for cessation.",2025-10-28T08:30:00Z
+patt-0008,Fatima,Khan,1975-05-14,female,fatima.khan@example.com,+1-555-0108,"Allergic to penicillin.",2025-10-28T08:35:00Z
+patt-0009,Dev,Reddy,2003-03-22,male,dev.reddy@example.com,+1-555-0109,"No chronic conditions.",2025-10-28T08:40:00Z
+patt-0010,Isha,Malhotra,1995-08-05,female,isha.malhotra@example.com,+1-555-0110,"Active athlete, runner.",2025-10-28T08:45:00Z
+patt-0011,Priya,Nair,1987-01-19,female,priya.nair@example.com,+1-555-0111,"Mild seasonal allergies.",2025-10-28T08:50:00Z
+patt-0012,Siddharth,Mehta,1990-10-10,male,siddharth.mehta@example.com,+1-555-0112,"Recovering from ACL surgery.",2025-10-28T08:55:00Z
+patt-0013,Zara,Qureshi,1982-12-27,female,zara.qureshi@example.com,+1-555-0113,"On thyroid medication.",2025-10-28T09:00:00Z
+patt-0014,Arjun,Rao,1972-03-03,male,arjun.rao@example.com,+1-555-0114,"High cholesterol; on statin.",2025-10-28T09:05:00Z
+patt-0015,Laila,Verma,1999-06-16,female,laila.verma@example.com,+1-555-0115,"Mild eczema.",2025-10-28T09:10:00Z
+patt-0016,Manish,Iyer,1965-11-11,male,manish.iyer@example.com,+1-555-0116,"Type 2 diabetes; insulin dependent.",2025-10-28T09:15:00Z
+patt-0017,Nisha,Varma,2000-04-04,female,nisha.varma@example.com,+1-555-0117,"No known allergies.",2025-10-28T09:20:00Z
+patt-0018,Suhas,Patil,1983-09-21,male,suhas.patil@example.com,+1-555-0118,"Occasional migraines.",2025-10-28T09:25:00Z
+patt-0019,Ritika,Bansal,1994-02-28,female,ritika.bansal@example.com,+1-555-0119,"Uses contact lenses.",2025-10-28T09:30:00Z
+patt-0020,Omar,Sheikh,1977-07-07,male,omar.sheikh@example.com,+1-555-0120,"Recent travel history; chest X-ray pending.",2025-10-28T09:35:00Z
